@@ -1,0 +1,26 @@
+[
+  {
+    "keywords": ["summary", "objective", "profile"],
+    "suggestion": "Add a concise professional summary at the top highlighting role, years of experience, and core skills.",
+    "gap": "Missing or weak summary",
+    "recommend": ["summary", "objective", "profile"]
+  },
+  {
+    "keywords": ["achieved", "delivered", "improved", "increased", "decreased"],
+    "suggestion": "Use quantifiable achievements (percentages, revenue impact, time saved) with strong action verbs.",
+    "gap": "Lack of quantified impact",
+    "recommend": ["achieved", "improved", "reduced", "increased"]
+  },
+  {
+    "keywords": ["skills", "technical"],
+    "suggestion": "Create a dedicated 'Skills' section with tools, frameworks, and domains grouped logically.",
+    "gap": "No dedicated skills section",
+    "recommend": ["skills", "tools", "technologies"]
+  },
+  {
+    "keywords": ["experience", "responsibilities"],
+    "suggestion": "Use bullet points under each role starting with action verbs and outcomes.",
+    "gap": "Experience bullets need action/outcome structure",
+    "recommend": ["developed", "implemented", "optimized", "designed"]
+  }
+]

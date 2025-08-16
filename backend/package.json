@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:postgres": "node server_postgres.js",
+    "dev": "nodemon server.js",
+    "dev:postgres": "nodemon server_postgres.js",
+    "setup:neon": "node setupNeonDatabase.js",
+    "test": "node testAnalyzer.js",
+    "test:db": "node testDbConnection.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcrypt": "^6.0.0",
+    "compromise": "^14.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "mammoth": "^1.6.0",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^6.12.0",
+    "path": "^0.12.7",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.16.3",
+    "razorpay": "^2.9.2",
+    "stripe": "^16.6.0"
+  }
+}
