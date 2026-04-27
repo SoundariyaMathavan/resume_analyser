@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 AI-Powered Resume Analyzer
 
 A sophisticated resume analysis platform that uses advanced NLP and AI to provide comprehensive resume insights, ATS compatibility scoring, and professional recommendations.
@@ -245,3 +246,6 @@ For support and questions:
 ---
 
 **Built with ❤️ using Node.js, React, and AI technologies**
+=======
+# resume_analyser
+>>>>>>> ee3573d84507c028ba2668d6ab097ea630ca12c8
